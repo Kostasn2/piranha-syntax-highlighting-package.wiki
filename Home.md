@@ -3,7 +3,12 @@
 There are two methods to install the Piranha Syntax Highlighter in Sublime Text:
 
 ### 1. **Installation via Sublime Text's Command Palette**
-This option will be available soon, simplifying the process for users to directly install the package through Sublime Text's built-in features.
+You can now download and install the package through Command Palette.
+
+1. Press `Ctrl+Shipt+P`, to open the Command Palette.
+2. Search `Package Control: Install Package`.
+3. Search for `Piranha`, and dwoanload it.
+Now it is available through the availabe languages as Piranha!
 
 ### 2. **Manual Installation**
 
